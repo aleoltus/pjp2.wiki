@@ -12,7 +12,7 @@ Mgr. Inż. Ewa Erdmann
 Specyfikacja Wymagań Systemowych (SWS)	Nr wersji: 1
 Odpowiedzialny za dokument:
 Aleksandra Ołtuszyk	Data pierwszego sporządzenia: 12.11.16
-	Data ostatniej aktualizacji: 12.11.16
+	Data ostatniej aktualizacji: 24.01.17
 Historia dokumentu
 Wersja	Opis modyfikacji	Rozdział / strona	Autor modyfikacji	Data
 1	Wstępna wersja	całość	Aleksandra Ołtuszyk	12.11.16
@@ -304,4 +304,3 @@ Opis / uzasadnienie:	•	Projekt jest otwarty dla wszystkich. Jest możliwość 
 •	Wpisywanie przez użytkownika swojego imienia
 •	Stworzenie rankingu
 		
-
